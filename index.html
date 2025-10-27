@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="background" class="background">
+        <form id="dataForm" class="form-container">
+            <h2>Введите данные</h2>
+            
+            <div class="form-field">
+                <label for="lastName">Фамилия*</label>
+                <input type="text" id="lastName" class="input-field" required>
+            </div>
+            
+            <div class="form-field">
+                <label for="firstName">Имя*</label>
+                <input type="text" id="firstName" class="input-field" required>
+            </div>
+            
+            <div class="form-field">
+                <label for="middleName">Очество</label>
+                <input type="text" id="middleName" class="input-field">
+            </div>
+            
+            <div class="form-field">
+                <label for="email">Электронная Почта*</label>
+                <input type="email" id="email" class="input-field" required>
+                <div class="error-message" id="emailError"></div>
+            </div>
+            
+            <div class="form-field">
+                <label for="phone">Номер Телефона*</label>
+                <input type="tel" id="phone" class="input-field" required>
+                <div class="error-message" id="phoneError"></div>
+            </div>
+            
+            <div class="form-field">
+                <label for="country">Страна*</label>
+                <input type="text" id="country" class="input-field" required>
+            </div>
+            
+            <div class="form-field">
+                <label for="city">Город*</label>
+                <input type="text" id="city" class="input-field" required>
+            </div>
+            
+            <button type="submit" id="submitButton" class="submit-button">Отправить</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
